@@ -1,3 +1,4 @@
+05 October 2015
 Here is the early stage of our vision of visual design of the game.
  
 ***
