@@ -1,3 +1,4 @@
+16.October.2015
 Discussion was held at the university. 
 
 This page presents basic early stage understanding of what we want to do and how to do it. Actual program may or my not corresponds to element mentioned below as changes might be made during working process.  
