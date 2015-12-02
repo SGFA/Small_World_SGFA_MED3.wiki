@@ -56,5 +56,6 @@
 
 **Implementation**
 [[Implementation Design Early stage]]
+[[Visual Design (first vision)]]
 
 
