@@ -6,5 +6,5 @@
 **client_package** 
 
 
-**map_package **
+**map_package**
 * [[Field Class API]]
