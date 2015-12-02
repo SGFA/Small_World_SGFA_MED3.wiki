@@ -56,6 +56,9 @@
 
 ##Brainstorming Phase
 
+**Board game pieces**
+[[Small World Board Game(Inside the box)]]
+
 **Implementation**
 * [[Implementation Design Early stage]]
 
