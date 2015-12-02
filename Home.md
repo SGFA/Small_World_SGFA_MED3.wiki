@@ -3,7 +3,9 @@
 ## Project Overview 
 
 ***
+
 **client_package** 
+
 * [[Ability Class API]]
 * [[Bonus Class API]]
 * [[Dice Class API]]
@@ -20,10 +22,39 @@
 
 
 **map_package**
+
 * [[Field Class API]]
 * [[Map Class API]]
-*
+* [[MapHandler Class API]]
+* [[MapTwoPlayer Class API]]
+* [[TerrainType Class API]]
 
 **menu_package**
 
+* [[Lobby_Screen Class API]]
+* [[Server_Screen Class API]]
+* [[Welcome_Screen Class API]]
+
 **server_package**
+
+* [[Client Class API]]
+* [[Server Class API]]
+
+
+## Design Phase
+
+* [[Action diagram]]
+
+* [[Class Diagrams Sketches]]
+
+* [[2 Player Map design]]
+
+
+
+
+##Brainstorming Phase
+
+**Implementation**
+[[Implementation Design Early stage 16 October 2015]]
+
+
