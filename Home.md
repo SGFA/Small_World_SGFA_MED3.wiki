@@ -55,7 +55,8 @@
 ##Brainstorming Phase
 
 **Implementation**
-[[Implementation Design Early stage]]
-[[Visual Design (first vision)]]
+
+* [[Implementation Design Early stage]]
+* [[Visual Design (first vision)]]
 
 
