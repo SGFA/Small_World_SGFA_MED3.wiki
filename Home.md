@@ -55,6 +55,6 @@
 ##Brainstorming Phase
 
 **Implementation**
-[[Implementation Design Early stage 16.October.2015]]
+[[Implementation Design Early stage]]
 
 
