@@ -1,6 +1,6 @@
 # Server_Screen Class API
 
-In this part of the code, it shows the basic visual interface structure of the server menu page. In this stage, user can chose between Join the existing online game or as the host for the gameplay.On the left of the screen all the available server information will appear, on the right side users can chose between to be the client join in the server or be the host by clicking one of the buttons. The back button at the left down corner, will transfer the screen to the first page of the game.    
+In this part of the code, it shows the basic visual interface structure of the server menu page. In this stage, the user can choose between Join the existing online game or as the host for the gameplay.On the left of the screen, all the available server information will appear, on the right side users can choose between to be the client join in the server or be the host by clicking one of the buttons. The back button at the left down corner will transfer the screen to the first page of the game.    
 
 ## Notable methods
 | Method        | Description |
@@ -13,5 +13,4 @@ In this part of the code, it shows the basic visual interface structure of the s
 | g.drawString( ) | By calling the graphic variable g and the drawString( ) function. The information with in the bracket will be print out on the screen as a String. Moreover, the start location can be set by define the parameter. <br> **Sample invocation:** `g.drawString("The list of avilable server : " + serverList, 20, 100);` |
 | System.exit(0) | The build in function in slick2D=, which can terminate the entire program.  <br> **Sample invocation:** `System.exit(0);` |
 | int getID( ) | One key methods for the BasicGameState game class, which can remote the program switching between different phases. <br> **Sample invocation:** `public int getID() {return 0;}` |
-
 
