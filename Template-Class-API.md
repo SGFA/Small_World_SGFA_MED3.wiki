@@ -1,0 +1,1 @@
+Template class holds common variables of Race and Ability classes. 
