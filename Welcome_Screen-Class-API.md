@@ -5,7 +5,7 @@ In this part of the code, it shows the basic visual interface structure of the s
 ## Notable methods
 | Method        | Description |
 | ------------- |-------------|
-| init(GameContainer gc, StateBasedGame sbg)    | Initialise all the graphic elements in this stage of the interface. And navigate the image source to the certain variable. <br> **Sample invocation:** `background_img = new Image("res/small world.png");| 
+| init(GameContainer gc, StateBasedGame sbg)    | Initialise all the graphic elements in this stage of the interface. And navigate the image source to the certain variable. <br> **Sample invocation:** `background_img = new Image("res/small world.png");//| 
 | render(GameContainer gc, StateBasedGame sbg, Graphics g)   | Returns the defence value of the Field, which is an int that determines how hard the field is to conquer and defaults to 2. <br> **Sample invocation:** `if (map.field1pt1.getDefenceValue()!=2) // do stuff`  |
 | update(GameContainer gc, StateBasedGame sbg, int delta)  | Sets the defence value of the Field, which is an int that determines how hard the field is to conquer and defaults to 2. Useful when placing units. <br> **Sample invocation:** `map.field1pt1.setDefenceValue(3);` |
 | isMouseOver() | Returns a String containing the terrain type of the Field. Note that this variable cannot be set, as it is locked upon instantiation of the Field using an enumerator. <br> **Sample invocation:** `if (map.field1pt1.getTerrainType().equals("Water")) // do stuff;` |
