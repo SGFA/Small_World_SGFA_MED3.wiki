@@ -12,7 +12,6 @@
 * [[Game Class API]]
 * [[GameController Class API]]
 * [[GameHandler Class API]]
-* [[Main Class API]]
 * [[Owner Class API]]
 * [[Pair Class API]]
 * [[Player Class API]]
