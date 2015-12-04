@@ -32,6 +32,8 @@ Below you can find documentation of this project.
 * [[Player Class API]]
 * [[Race Class API]]
 * [[Stack Class API]]
+* [[SerializationHandler Class API]]
+* [[StackShop Class API]]
 * [[Template Class API]]
 
 
