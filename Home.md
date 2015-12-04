@@ -67,4 +67,4 @@
 
 ## Milestones
 
-
+* [[The overview of the milestones]]
