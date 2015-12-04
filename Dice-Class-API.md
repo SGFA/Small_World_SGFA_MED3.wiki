@@ -1,6 +1,6 @@
 # Dice Class API
 
-Class representing a die. Can roll it with the public static int roll() method.
+Class representing a six-sided die with the values 0, 0, 0, 1, 2, 3 as used in the game. Can roll it with the public static int roll() method.
 
 ##Notable Methods
 | Method        | Description |
