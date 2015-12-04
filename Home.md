@@ -5,7 +5,7 @@ It is designed to be played by configurations of 2/3/4 or 5 players, how ever on
 
 Rules and gameplay was kept as in original SmallWorld game. However majority of functionalities are yet to be designed. Currently game contains 4 stages: 
 
-**Welcome Screen** : User can choose to play a gay or exit the program.
+**Welcome Screen** : User can choose to play a game or exit the program.
 
 **Server Screen** : User can choose to join IP, become a host of the game or go back to the previous stage
 
