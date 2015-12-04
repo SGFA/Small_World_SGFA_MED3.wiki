@@ -1,6 +1,6 @@
 # StackShop Class API
 
-This class extends JDialog, implements MouseListener and represents the game's combo shop. As is evident from this, it uses java swing. It pulls the race and ability images from the races and abilities in the GameController.stack.abilityStack and GameController.stack.raceStack ArrayLists using its getComboImage method and displays them in a separate window. By clicking on them, the player can assign them to him- or herself. The actual that happens when you click something is applied via the MouseListener's innate methods.
+This class extends JDialog, implements MouseListener and represents the game's combo shop. As is evident from this, it uses java swing. It pulls the race and ability images from the races and abilities in the GameController.stack.abilityStack and GameController.stack.raceStack ArrayLists using its getComboImage method and displays them in a separate window. By clicking on them, the player can assign them to him- or herself. The actual logic that happens when you click something is applied via the MouseListener's innate methods.
 
 
 
