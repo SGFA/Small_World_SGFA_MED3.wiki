@@ -14,11 +14,3 @@ In this part of the code, it contains the method which build the corporation wit
 | int getID( ) | One key methods for the BasicGameState game class, which can remote the program switching between different phases. <br> **Sample invocation:** `public int getID() {return 0;}` |
 
 
-## BasicGameState game class
-In slick2d game engine, the BasicGameState game class allows us switch different game phases by enter one integer in the constructor. In this project, all the stage was showed as a number variable, and all the variables have been initialised in the GameHandler class. 
-
-Firstly, create an integer variable : <br> **Sample invocation:**     `	public static final int WELCOME_SCREEN = 0;`
-
-Secondly, by addState function, connect different state variable and the state classes together :  <br> **Sample invocation:**     `this.addState(new Welcome_Screen(WELCOME_SCREEN));`
-
-Thirdly, Call the state number variable, let it display on the screen. And by this.enterState( ) function, set the initial start screen for the program.   <br> **Sample invocation:**     `this.getState(SERVER_SCREEN).init(gc, this);   		this.enterState(WELCOME_SCREEN);`
